@@ -1,0 +1,75 @@
+# =========================
+# Dependencies
+# =========================
+node_modules/
+
+# =========================
+# Environment variables (CRITICAL)
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Runtime / temp files
+# =========================
+tmp/
+temp/
+*.tmp
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor folders
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Build / dist folders
+# =========================
+dist/
+build/
+out/
+
+# =========================
+# Uploaded files / user data
+# (important for your resume uploads)
+# =========================
+uploads/
+*.pdf
+*.docx
+
+# =========================
+# Coverage / testing
+# =========================
+coverage/
+.nyc_output/
+
+# =========================
+# Cache files
+# =========================
+.cache/
+*.cache
+
+# =========================
+# Misc
+# =========================
+*.pid
+*.seed
